@@ -1,0 +1,17 @@
+{
+    "name": "yves/token-meter-php",
+    "description": "A PHP implementation of a token encoding/decoding system with encryption capabilities, converted from C++ while maintaining the original logic and structure.",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Yves\\TokenMeterPhp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "yvesniyo",
+            "email": "niyobuhungiro.yves@gmail.com"
+        }
+    ],
+    "require": {}
+}
