@@ -1,6 +1,6 @@
 # Electricity meters Token System in PHP
 
-A PHP implementation of a token encoding/decoding system with encryption capabilities, converted from C++ while maintaining the original logic and structure.
+A PHP implementation of a token encoding/decoding system with encryption capabilities, converted from https://github.com/yvesniyo/Cpp-Token-Encypty-Decrypt-Arduino C++ while maintaining the original logic and structure.
 
 ## Overview
 
